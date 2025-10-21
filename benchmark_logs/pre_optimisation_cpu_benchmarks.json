@@ -1,0 +1,10 @@
+{
+    "model": "../model/yolov8_cone_barrier_best.pt",
+    "inference_image": "b1c66a42-6f7d68ca.jpg",
+    "framework" : "Ultralytics",
+    "imgsz": 640,
+    "batch": 1,
+    "iterations": 100,
+    "fps": 15.78,
+    "total_time": 6.34
+}

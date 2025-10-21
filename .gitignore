@@ -1,0 +1,38 @@
+# Models
+model/
+*.pt
+*.onnx
+*.engine
+
+# Dataset images/labels
+data
+merged_dataset/train/*
+merged_dataset/valid/*
+merged_dataset/test/*
+
+# Raw datasets
+/content/traffic*
+/content/drive*
+*.zip
+
+# Logs & cache
+*.log
+*.cache
+*.jsonl
+
+# Jupyter/Colab
+.ipynb_checkpoints
+.DS_Store
+
+# PyTorch / ONNX
+__pycache__/
+*.pth
+*.onnx_data
+
+# Virtualenvs
+venv/
+virtualenv/
+env/
+*.egg-info/
+
+

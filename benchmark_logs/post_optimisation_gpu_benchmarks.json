@@ -1,0 +1,11 @@
+{
+    "model": "/content/best_optimized.onnx",
+    "platform": "Colab GPU",
+    "format": "ONNX",
+    "inference_image": "b1c66a42-6f7d68ca.jpg",
+    "imgsz": 640,
+    "batch": 1,
+    "iterations": 100,
+    "fps": 123.76,
+    "total_time": 0.81
+}

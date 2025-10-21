@@ -1,0 +1,11 @@
+{
+    "model": "/content/drive/MyDrive/dataset/yolov8_cone_barrier_best.pt",
+    "inference_image": "/content/drive/MyDrive/dataset/test.jpg",
+    "device": "Colab GPU",
+    "framework": "PyTorch (ultralytics)",
+    "imgsz": 640,
+    "batch": 1,
+    "iterations": 100,
+    "fps": 82.33,
+    "total_time": 1.21
+}
