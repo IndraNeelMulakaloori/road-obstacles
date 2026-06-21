@@ -74,9 +74,3 @@ This is custom model script using **ensembled model** for object recognition
 ## Submission Note
 
 All code, results, and logs are committed to this repository. The trained weights are linked above via [Drive](https://drive.google.com/file/d/1k5MoSFBSfIteFOSHUjqEFV6XWUtOrHkY/view?usp=drive_link)
-
-
-## Contact info section 
-- Name : Venkata Sai Sri Indraneel Mulakaloori
-- Contact number : +12403546811 , +917095849219
-- Email address : indraneelmulakaloori@gmail.com
